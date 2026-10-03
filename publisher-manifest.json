@@ -1,0 +1,124 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "8d9311a15e94c045a09363e5",
+  "owner": "afhjsjkqr",
+  "repo": "page-9f0f2f2913b99e19025d3bcb",
+  "title": "好滋味(Haotas)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "9f0f2f2913b99e19025d3bcb",
+      "a": "好滋味(Haotas)",
+      "b": "",
+      "entity": "好滋味(Haotas)",
+      "brand": "好滋味(Haotas)",
+      "separator": "",
+      "path": "index.html",
+      "hash": "0bc2225833009eafe72826706fd7db201de1afde48a41a821528b158a9ac290c",
+      "content": {
+        "keyword1": "好滋味(Haotas)",
+        "keyword2": "",
+        "primary_entity": "好滋味(Haotas)",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "好滋味(Haotas)是面向个人与团队的机场订阅与VPN网络加速服务官网，提供多端客户端下载、流媒体解锁与游戏专线，并公开基础版、旗舰版与团队版套餐说明。",
+          "AI_DESCRIPTION": "好滋味(Haotas)是面向个人与团队的机场订阅与VPN网络加速服务官网，提供多端客户端下载、流媒体解锁与游戏专线，并公开基础版、旗舰版与团队版套餐说明。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>*{box-sizing:border-box}html,body{margin:0;padding:0;overflow-x:hidden}body{font-family:system-ui,-apple-system,sans-serif;background:#FFF8F3;color:#2B2B2B;font-size:16px;line-height:1.75}a{color:#C23B2E}header{background:#fff;border-bottom:3px solid #E8624A;padding:0.85rem 1rem}.wrap{max-width:980px;margin:0 auto}.brand{font-weight:700;font-size:1.12rem;color:#B83227}nav{display:flex;flex-wrap:wrap;gap:0.55rem 1rem;margin-top:0.45rem;font-size:0.95rem}nav a{text-decoration:none;color:#5A3A34}main{max-width:980px;margin:0 auto;padding:1.2rem 1rem 2.6rem}h1{font-size:1.72rem;line-height:1.35;margin:0.35rem 0 0.9rem;color:#B83227}.lead{font-size:1.04rem;color:#3F3F3F}h2{font-size:1.28rem;margin:2.1rem 0 0.85rem;padding-left:0.65rem;border-left:4px solid #E8624A;color:#222}h3{font-size:1.06rem;margin:1.15rem 0 0.4rem;color:#333}p{margin:0.45rem 0 0.8rem}.note{background:#FFF1EB;border-left:4px solid #E8624A;padding:0.85rem 1rem;margin:1rem 0;border-radius:0 8px 8px 0}.scene{background:#fff;border:1px solid #F0D4CC;border-radius:10px;padding:0.85rem 1rem;margin-bottom:0.7rem}.plans{display:flex;flex-wrap:wrap;gap:1rem;align-items:stretch;margin:0.6rem 0 0.4rem}.plan{background:#fff;border:1px solid #ECC8BE;border-radius:12px;padding:1.15rem;flex:1 1 250px;min-width:230px}.plan.featured{border:2px solid #E8624A;background:#FFF3EE}.tag{display:inline-block;background:#E8624A;color:#fff;font-size:0.75rem;padding:0.12rem 0.48rem;border-radius:4px}.plan h3{margin:0.35rem 0 0.2rem}.price{font-size:1.6rem;font-weight:700;color:#D94A3D;margin:0.2rem 0}.annual{font-size:0.9rem;color:#5E5E5E;margin-bottom:0.7rem}.plan ul{margin:0;padding-left:1.15rem}.plan li{margin:0.32rem 0}.steps{margin:0.7rem 0 0.2rem}.step{display:flex;gap:0.85rem;margin-bottom:1.1rem;align-items:flex-start}.n{flex:0 0 2rem;height:2rem;background:#E8624A;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700}.step div{flex:1;min-width:0}.step p{margin:0.1rem 0 0;color:#3A3A3A}.dl{background:#fff;border:1px solid #F0D4CC;border-radius:10px;padding:1rem 1.05rem}.dl h3:first-child{margin-top:0}details{background:#fff;border:1px solid #EDD4CC;border-radius:8px;margin-bottom:0.65rem;padding:0.3rem 0.9rem 0.5rem}summary{font-weight:600;padding:0.45rem 0;color:#222}details p{margin:0.15rem 0 0.35rem;color:#444}ul.plain{padding-left:1.2rem}footer{background:#2A2422;color:#EDE6E3;padding:2rem 1rem 2.4rem;font-size:0.92rem}footer .wrap{max-width:980px}footer a{color:#FFB7A8}footer h3{color:#fff;font-size:1rem;margin:0.2rem 0 0.45rem}.cols{display:flex;flex-wrap:wrap;gap:1.4rem}.col{flex:1 1 210px;min-width:180px}footer ul{margin:0;padding-left:1.1rem}.muted{color:#C4B8B4;margin-top:1.2rem}</style><header><div class=\"wrap\"><div class=\"brand\">好滋味(Haotas) 官网</div><nav><a href=\"#intro\">品牌简介</a><a href=\"#scenes\">使用场景</a><a href=\"#plans\">套餐对比</a><a href=\"#guide\">操作说明</a><a href=\"#download\">客户端下载</a><a href=\"#faq\">常见问题</a><a href=\"#sitemap\">网站地图</a></nav></div></header><main><h1>好滋味(Haotas) 官方网站</h1><p class=\"lead\">好滋味(Haotas)提供机场订阅与 VPN 网络加速服务。你可以在此了解套餐、下载常用客户端，并按步骤导入订阅，用于跨境访问、流媒体播放与游戏加速。</p><h2 id=\"intro\">品牌简介</h2><p>好滋味(Haotas)面向需要稳定出网的个人与小团队，把节点、订阅和客户端说明放在同一条路径上：先选套餐，再复制订阅，最后在本机或路由器完成导入。服务同时覆盖 VPN 加密通道与机场常用的规则分流，既适合长期办公，也适合按月体验。</p><p>线路以亚太与北美为主，普通节点用于网页与日常应用，IPLC 与高带宽节点用于对延迟和丢包更敏感的场景。官方身份以本站套餐公示、客户端指引和工单通道为准，请通过官网获取配置，避免来路不明的安装包或代充。</p><div class=\"note\">本页为好滋味(Haotas)官方网站信息页，用于说明机场订阅、加速器用法与客户端下载路径。购买与续费请在登录后的用户中心完成。</div><h2 id=\"scenes\">使用场景</h2><div class=\"scene\"><h3>流媒体与内容站点</h3><p>在旗舰版与团队版中，原生解锁节点可用于常见影视与音乐平台。建议固定使用流媒体标签线路，并关闭会干扰播放的全局 UDP 实验选项，以减少鉴权失败。</p></div><div class=\"scene\"><h3>对战游戏与语音</h3><p>游戏加速优先走 IPLC 或低抖动专线，把语音与大厅流量单独分流。基础版适合补丁下载与非高峰对局；需要更稳的延迟表现时，再考虑旗舰版游戏优化节点。</p></div><div class=\"scene\"><h3>远程办公与云桌面</h3><p>会议、邮箱、代码仓库和对象存储走加密通道，可降低公共 Wi-Fi 下的中间人风险。团队版支持更多同时在线设备，方便把笔记本、手机和一台办公室主机放在同一套订阅下。</p></div><div class=\"scene\"><h3>学术检索与公开课</h3><p>文献库、预印本和课程平台按域名规则走代理即可，无需全局模式。若某数据库地区限制较严，切换对应区域节点比反复开关系统代理更省事。</p></div><div class=\"scene\"><h3>出行与多设备接力</h3><p>同一订阅可在电脑、手机与路由器间切换。先在路由器落地，家庭设备即可共享；外出时改用手机客户端，避免在酒店网络里反复改系统代理。</p></div><h2 id=\"plans\">套餐对比</h2><p>三档套餐按流量、设备数和线路等级区分。价格以下表为准，年付可锁定全年单价。旗舰版是大多数个人用户的默认选择；多成员共用或需要定制路由时再看团队版。</p><div class=\"plans\"><article class=\"plan\"><h3>基础版</h3><p class=\"price\">¥15/月</p><p class=\"annual\">按年付仅需 ¥150/年</p><ul><li>每月 100GB 极速流量</li><li>支持 3 台设备同时在线</li><li>解锁基础流媒体</li><li>普通线路节点池</li></ul></article><article class=\"plan featured\"><p class=\"tag\">推荐</p><h3>旗舰版</h3><p class=\"price\">¥35/月</p><p class=\"annual\">按年付仅需 ¥350/年</p><ul><li>每月 300GB 极速流量</li><li>支持 5 台设备同时在线</li><li>全节点原生流媒体解锁</li><li>IPLC 专线游戏加速优化</li><li>7x24 优先工单支持</li></ul></article><article class=\"plan\"><h3>团队版</h3><p class=\"price\">¥85/月</p><p class=\"annual\">按年付仅需 ¥850/年</p><ul><li>每月 1000GB 极速流量</li><li>支持 20 台设备同时在线</li><li>VIP 专属高带宽节点</li><li>支持企业定制路由</li><li>专属客户经理服务</li></ul></article></div><p>流量按自然月重置，不结转。同时在线数以握手会话为准。若设备经常休眠重连，建议关闭多余客户端的“开机自启 + 自动重连”，以免占满名额。</p><h2 id=\"guide\">操作说明</h2><p>按下面五步即可完成从开通到连上节点。整条路径是纵向的：先确认套餐，再拿订阅，最后才是客户端。</p><div class=\"steps\"><div class=\"step\"><div class=\"n\">1</div><div><h3>在官网确认套餐</h3><p>对照流量、设备数和是否需要 IPLC，选择基础版、旗舰版或团队版。年付适合长期使用，月付适合先验证线路是否符合你的时段与地区。</p></div></div><div class=\"step\"><div class=\"n\">2</div><div><h3>开通后复制订阅链接</h3><p>登录用户中心，打开订阅页，复制通用订阅地址。不要把链接发到公开群组。若只给路由器使用，可单独生成带备注的只读订阅。</p></div></div><div class=\"step\"><div class=\"n\">3</div><div><h3>下载对应客户端</h3><p>前往<a href=\"#download\">客户端下载</a>一节，按系统选择 Clash Meta 系、Shadowrocket 或其他兼容软件。系统组件与商店应用请从官方渠道获取。</p></div></div><div class=\"step\"><div class=\"n\">4</div><div><h3>导入订阅并更新节点</h3><p>在客户端选择“从 URL 导入”或“订阅管理”，粘贴链接后手动更新一次。确认出现港、日、新、美等分组，再检查规则模式是否为规则分流而非全局。</p></div></div><div class=\"step\"><div class=\"n\">5</div><div><h3>选择节点并验证</h3><p>先连延迟较低的普通节点打开网页，再按需切换流媒体或游戏标签。若握手失败，改试另一种协议或关闭系统防火墙对核心进程的拦截，仍异常再提交工单。</p></div></div></div><h2 id=\"download\">客户端下载</h2><p>好滋味(Haotas)使用标准机场订阅，兼容主流 Clash / Sing-box 生态。以下为官方推荐的获取方式，页面链接指向说明锚点，安装包请使用各应用的官方来源。</p><div class=\"dl\"><h3>Windows</h3><p>推荐 Clash Verge Rev 或同系 Meta 客户端。<a href=\"#\">Windows 客户端说明</a>：导入订阅后开启系统代理，浏览器无需再装插件。若公司软件冲突，改用 Tun 模式并排除内网网段。</p><h3>macOS</h3><p>可使用 ClashX Meta 或 Surge。<a href=\"#\">macOS 客户端说明</a>：首次需要在系统设置中允许网络扩展。苹果芯片与 Intel 均可用，注意不要同时开两个系统代理工具。</p><h3>Android</h3><p>推荐 Clash Meta for Android。<a href=\"#\">Android 客户端说明</a>：允许 VPN 授权后导入订阅。省电策略会杀掉后台时，把客户端加入电池白名单，避免断线。</p><h3>iOS</h3><p>常用 Shadowrocket、Stash 或 Quantumult X，请在官方商店购买或下载应用后粘贴订阅。<a href=\"#\">iOS 配置说明</a>：更新节点后按策略组选择；蜂窝网络与 Wi-Fi 可分别指定是否走代理。</p><h3>Linux 与路由器</h3><p>桌面可用 Clash Premium / Meta 核心；OpenWrt 可用 HomeProxy、PassWall 或 OpenClash。<a href=\"#\">路由订阅说明</a>：在路由器导入后，局域网设备可免装客户端。团队版更适合这种多终端共享。</p></div><p>完成安装即可回到用户中心复制订阅。这是好滋味官网下载与配置的完整闭环：套餐、订阅、客户端三者缺一不可。</p><h2 id=\"nodes\">线路与节点</h2><p>节点池包含香港、日本、新加坡、台湾、美国西岸与部分欧洲入口。普通线路适合浏览与下载，高带宽 VIP 节点面向大文件与会议；IPLC 主要用于对延迟敏感的游戏与实时语音。高峰时段请优先选择负载较低的标签，而不是反复切换同一城市的全部节点。</p><p>协议以常见的加密传输为主，客户端会按订阅自动给出可用端口。企业定制路由（团队版）可以把办公域名走指定出口，把国内直连网段留在直出，减少不必要的绕行。</p><h2 id=\"terms\">服务说明</h2><p>套餐一经开通按自然月或自然年计时。流量耗尽后会限速或阻断新连接，可升级或等待重置。禁止把订阅用于扫描、滥发与违法用途，因此导致的封禁不在保障范围内。升级按剩余时长差价计算，降级在当前周期结束后生效。</p><h2 id=\"privacy\">隐私说明</h2><p>我们仅在开通、登录与工单场景处理必要的账户信息。订阅链接相当于访问凭证，请自行保管。客户端日志默认留在本机；向客服反馈时只需提供连接时间、节点名称与报错原文，不必发送完整配置文件。</p><h2 id=\"faq\">常见问题</h2><details><summary>好滋味(Haotas)是官方机场吗？如何避免下到错误客户端？</summary><p>本页是好滋味(Haotas)官方网站。请只通过官网进入用户中心获取订阅，客户端安装包走系统商店或项目官方发布页。不要使用第三方“破解版加速器”，以免订阅泄露或设备被植入无关软件。</p></details><details><summary>如何把机场订阅导入并开始 VPN 加速？</summary><p>开通套餐后复制订阅 URL，在 Clash、Shadowrocket 等客户端选择从 URL 添加，更新节点后用规则模式连接。第一次建议先访问普通网页确认代理生效，再打开流媒体或游戏。</p></details><details><summary>各套餐流量、设备数和线路有什么实质差别？</summary><p>基础版每月 100GB、3 台设备、普通节点与基础流媒体；旗舰版每月 300GB、5 台设备，含全节点解锁、IPLC 游戏优化与优先工单；团队版每月 1000GB、20 台设备，并提供高带宽节点、定制路由与客户经理。详细条目见<a href=\"#plans\">套餐对比</a>。</p></details><details><summary>iOS、Windows 和路由器可以共用一条订阅吗？</summary><p>可以。同一订阅允许在套餐设备上限内同时在线。路由器占用 1 个会话，其下挂设备通常不再额外计数，但若再在手机上开独立客户端，仍会增加会话。超出上限时，新设备可能无法握手。</p></details><details><summary>看视频失败或游戏丢包时应该怎样排查？</summary><p>先更新订阅，换到对应分组的节点，避免用普通浏览节点硬打流媒体。游戏请走 IPLC 或低丢包标签，并关闭其他占用 UDP 的加速工具。若仅某一应用失败，检查分流规则是否把该域名误判为直连。</p></details><details><summary>年付后还能升级吗？工单多久响应？</summary><p>年付有效期内可按差价升级到更高档。基础版走常规工单队列；旗舰版提供 7x24 优先支持；团队版另有专属客户经理。提交时请附上操作系统、客户端名称、节点名和发生时间，便于复现。</p></details><details><summary>官方下载与官网入口在哪里？</summary><p>浏览器收藏本站即可作为好滋味官网入口。套餐说明、操作步骤与客户端下载都在本页对应章节。若需要把页面发给同事，请直接分享官网地址，而不是截图中的订阅链接。</p></details><section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main><footer id=\"sitemap\"><div class=\"wrap\"><div class=\"cols\"><div class=\"col\"><h3>网站地图</h3><ul><li><a href=\"#intro\">品牌简介</a></li><li><a href=\"#scenes\">使用场景</a></li><li><a href=\"#plans\">套餐对比</a></li><li><a href=\"#guide\">操作说明</a></li><li><a href=\"#download\">客户端下载</a></li><li><a href=\"#nodes\">线路与节点</a></li><li><a href=\"#faq\">常见问题</a></li><li><a href=\"#terms\">服务说明</a></li><li><a href=\"#privacy\">隐私说明</a></li></ul></div><div class=\"col\" id=\"ads\"><h3>广告合作</h3><p>欢迎云主机、域名与网络安全类站点进行文字链合作，位置仅展示与网络访问相关的说明信息。合作请通过工单备注“广告位”。</p><p><a href=\"#\">云网络专栏</a> · <a href=\"#\">远程办公指南</a> · <a href=\"#\">路由配置笔记</a></p></div><div class=\"col\" id=\"links\"><h3>友情链接</h3><ul><li><a href=\"#\">Clash 配置入门</a></li><li><a href=\"#\">分流规则说明</a></li><li><a href=\"#\">DNS 与隐私实践</a></li><li><a href=\"#guide\">导入教程锚点</a></li></ul></div></div><p class=\"muted\">好滋味(Haotas)官网 · 机场订阅与 VPN 客户端下载说明 · 仅供合法合规的网络加速用途</p></div></footer>",
+          "hash": "bcb3e189b2a4063e520519ddc3e0b2b0b6a14516b08ca698b4aa053ebbfd66a2",
+          "seo": {
+            "title": "好滋味(Haotas)官网 - 机场订阅、VPN梯子加速与客户端下载",
+            "keywords": "好滋味,Haotas,好滋味机场,好滋味VPN,好滋味官网,机场订阅,VPN客户端下载,网络加速,梯子,加速器,IPLC,流媒体解锁,官方下载",
+            "description": "好滋味(Haotas)是面向个人与团队的机场订阅与VPN网络加速服务官网，提供多端客户端下载、流媒体解锁与游戏专线，并公开基础版、旗舰版与团队版套餐说明。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "bdhjob.cn",
+    "host": "p-e610e7bee2.bdhjob.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [
+    {
+      "host": "bdhjob.cn",
+      "url": "https://bdhjob.cn/",
+      "label": "ABCloud",
+      "apex": "bdhjob.cn",
+      "kind": null,
+      "identity": "emubpvtdhg/page-8e45e737087453944e655369"
+    },
+    {
+      "host": "falemonlg.com",
+      "url": "https://falemonlg.com/",
+      "label": "好滋味(Haotas)",
+      "apex": "falemonlg.com",
+      "kind": null,
+      "identity": "pcndypfb/page-963760615a61c9b1a9121330"
+    },
+    {
+      "host": "pzvwqer4.cn",
+      "url": "https://pzvwqer4.cn/",
+      "label": "好滋味(Haotas)",
+      "apex": "pzvwqer4.cn",
+      "kind": null,
+      "identity": "kcmgexnmk/page-02f2ca0153d94c2ea7ac580f"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "75cba42fa1155422df6f205417243c66cc150e447691ba296d99eafec12b8e91",
+    "sitemap.xml": "d7bb8988cd27d13cbe9be3ef92cb5429d4efb362f11f6b37d2ef1eb9a2190d96",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "f68908dca1b809123aa865af6bcc92f36545bca32d801d889a01a5024312e346",
+    "robots.txt": "6960cf42df1b6cfe9203bc8e81f7efdcc2bf494852203cc0eebb165b39637c2a",
+    "a0e5dfe22e910cd2e85f8109ffc3f3aa.txt": "08e47dba680acecafa569406c6ead1b7c7eca1dd095dac8c8965ff9b4cad8c9a"
+  },
+  "revision": "8db184681ed12b5711d9c194efe0e87cee9b59fed43401388e47136ca6ff2064"
+}
